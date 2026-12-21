@@ -1,6 +1,6 @@
 context:
   name: agentfem
-  version: "0.5.5"
+  version: "0.5.6"
   python_min: "3.11"
 
 package:
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 0b5df602968cb8c4254914982b793d98835ab35732021a3c0233ca791620b866
+  sha256: 74d54b74f03592ab06884319bd797c16b83519c434e7cbd207f86cf2a34e4021
 
 build:
   number: 0
