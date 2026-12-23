@@ -7,24 +7,24 @@ Home: https://github.com/haoming-luo/agentfem
 
 Package license: Apache-2.0
 
-Summary: AI-native finite-element computing for humans and agents.
+Summary: AI-native finite-element computing for humans and agents
 
 Development: https://github.com/haoming-luo/agentfem
 
 Documentation: https://haoming-luo.github.io/agentfem/
 
-AgentFEM is an open-source finite-element platform that turns engineering
-analyses into readable Python workflows shared by researchers, scripts,
-IDEs, future GUIs, and AI agents. It connects model definition, numerical
-solution, inspectable results, parameter campaigns, and learning-ready
-scientific data while retaining access to the FEniCSx/PETSc/MPI stack.
+AgentFEM is an open-source finite-element platform for researchers and AI agents.
+The win-64 package includes precompiled forms and viewer dependencies.
+Install with conda create -n agentfem-env --override-channels -c conda-forge agentfem
+and run agentfem.cmd doctor --json from the Windows environment directory.
+On Linux and macOS, the existing PETSc and MPI workflow remains available.
 
 Current build status
 ====================
 
 
 <table><tr>
-    <td>All platforms:</td>
+    <td>GitHub Actions</td>
     <td>
       <a href="https://github.com/conda-forge/agentfem-feedstock/actions/workflows/conda-build.yml">
         <img src="https://github.com/conda-forge/agentfem-feedstock/actions/workflows/conda-build.yml/badge.svg?event=push&branch=main">
