@@ -1,7 +1,7 @@
 # Generated for the feedstock by stage.py from a single source distribution.
 context:
   name: agentfem
-  version: "0.6.1"
+  version: "0.6.2"
 
 package:
   name: ${{ name }}
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: 7bcd1556cbcc22141f52015d0352381053abd668536fb0e43d76264d1bee6c84
+  sha256: 9ec2d234a22a70f59fd6ab15ff94ac07b49d2458542cb8fc045e051bf532c51e
 
 build:
   number: 0
